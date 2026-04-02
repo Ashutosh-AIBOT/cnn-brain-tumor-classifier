@@ -4,6 +4,8 @@ import plotly.graph_objects as go
 import plotly.express as px
 from PIL import Image
 from dashboard_core import (
+import utils.transport
+import utils.session
     predict_image, get_training_curves, 
     get_error_samples, get_export_metadata,
     get_dataset_stats
